@@ -1,5 +1,13 @@
 # Running a local copy
 
+1. [Prerequisites](https://github.com/VikopAppCreatingTeam/vi-organizer/wiki/Running-a-local-copy#prerequisites)
+2. [Installation](https://github.com/VikopAppCreatingTeam/vi-organizer/wiki/Running-a-local-copy#installataion)
+3. [Opening project](https://github.com/VikopAppCreatingTeam/vi-organizer/wiki/Running-a-local-copy#opening-project)
+4. [Deployment](https://github.com/VikopAppCreatingTeam/vi-organizer/wiki/Running-a-local-copy#deployment)
+5. [Common bugs](https://github.com/VikopAppCreatingTeam/vi-organizer/wiki/Running-a-local-copy#common-bugs)
+
+
+
 ### Prerequisites
 
 * some kind of **IDE** (we will use Intellij IDEA here),
